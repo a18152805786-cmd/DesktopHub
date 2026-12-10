@@ -139,6 +139,25 @@
 		</EmbeddedResource>
 	</ItemGroup>
 
+	<!-- A build gets the setup in daily use (repository current-setup/) next to the exe:
+	     profile, auto-organize rules, group layouts and the saved layout plan that the
+	     desktop groups are restored from at start-up. Only an output folder that has no
+	     profile yet is seeded, so a rebuild never touches a profile already in use. -->
+	<PropertyGroup>
+		<CurrentSetupDir>$(MSBuildProjectDirectory)\..\..\current-setup\</CurrentSetupDir>
+	</PropertyGroup>
+	<ItemGroup>
+		<CurrentSetupProfile Include="$(CurrentSetupDir)Profiles\**\*.json" />
+		<CurrentSetupAudit Include="$(CurrentSetupDir)runtime-audit\*" />
+	</ItemGroup>
+	<Target Name="SeedCurrentSetup" AfterTargets="Build"
+	        Condition="Exists('$(CurrentSetupDir)ProfileOptions.json') And !Exists('$(OutDir)Profiles\Default\options.json')">
+		<Copy SourceFiles="$(CurrentSetupDir)ProfileOptions.json" DestinationFolder="$(OutDir)" />
+		<Copy SourceFiles="@(CurrentSetupProfile)" DestinationFiles="@(CurrentSetupProfile->'$(OutDir)Profiles\%(RecursiveDir)%(Filename)%(Extension)')" />
+		<Copy SourceFiles="@(CurrentSetupAudit)" DestinationFolder="$(OutDir)audit" />
+		<Message Importance="high" Text="DesktopHub: seeded $(OutDir) with the setup in current-setup\" />
+	</Target>
+
 </Project>
 
 <!---->

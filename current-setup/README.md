@@ -18,10 +18,18 @@ GitHub release `desktophub-2026.12.10` as `DesktopHub-2.7.8.358-in-use-20261210.
 
 ## Why this folder exists
 
-Until now the repository held only the source. A fresh build starts with an
-empty profile: no groups, no auto-organize rules, no layout. The copy in daily
-use has been tuned since August, and none of that was in the repository. The
-files below are that profile.
+Until 2026-12-10 the repository held only the source. A build from it starts
+with an empty profile, and an empty profile looks like plain Desktop Frames:
+a "新建框" frame and a Startup Tips note, no desktop groups (their headers are
+restored at start-up from `audit\ui-phase5-5-layout-plan.json`, which a fresh
+build does not have), auto-organize off. That is what the friend's install kit
+shipped on 2026-12-05, which is why it looked nothing like the copy in use.
+
+Since then a Release or Debug build copies this folder next to the exe
+(`SeedCurrentSetup` in `Desktop Frames.csproj`): `ProfileOptions.json`,
+`Profiles\`, and `runtime-audit\` as `audit\`. It only does so when the output
+has no `Profiles\Default\options.json` yet, so rebuilding over a profile that
+is in use never overwrites it.
 
 ## Files
 
@@ -53,8 +61,11 @@ AI · 开发 (`AI_DEV`), 日常工具 (`DAILY_TOOLS`), 游戏 (`GAMES`),
    "刷新桌面布局".
 
 The paths in `auto_organize.json` and `native-desktop-layout-metadata.json` point
-at `C:\Users\71966\Desktop`. On another account or PC, edit them first, or the
-rules and group assignments will not match anything.
+at `C:\Users\71966\Desktop`. On another account or PC, replace them with that
+desktop's path first (the install kit does this during install), or the rules
+and group assignments will not match anything. The saved layout plan will not
+match another desktop either; DesktopHub then lays the groups out again for
+the desktop it finds.
 
 ## Refreshing this snapshot
 
