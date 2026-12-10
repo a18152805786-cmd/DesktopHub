@@ -1,0 +1,83 @@
+{
+  "Version": 2,
+  "Groups": {
+    "DAILY_TOOLS": {
+      "Column": 13,
+      "Row": 4,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 0,
+      "ManualRows": 0,
+      "IsManualSize": false,
+      "ExtraColumns": 5,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-24T15:52:00.0000000+00:00"
+    },
+    "AI_DEV": {
+      "Column": 14,
+      "Row": 1,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 0,
+      "ManualRows": 0,
+      "IsManualSize": false,
+      "ExtraColumns": 4,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-15T05:01:11.3080065+00:00"
+    },
+    "OFFICE_DOCUMENTS": {
+      "Column": 1,
+      "Row": 1,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 5,
+      "ManualRows": 2,
+      "IsManualSize": true,
+      "ExtraColumns": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-22T17:08:51.8989018+00:00"
+    },
+    "UNASSIGNED": {
+      "Column": 5,
+      "Row": 7,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 0,
+      "ManualRows": 0,
+      "IsManualSize": false,
+      "ExtraColumns": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-15T04:01:09.2819317+00:00"
+    },
+    "SYSTEM_TEMP": {
+      "Column": 5,
+      "Row": 5,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 3,
+      "ManualRows": 1,
+      "IsManualSize": true,
+      "ExtraColumns": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-19T08:35:41.8304766+00:00"
+    },
+    "RESEARCH_STUDY": {
+      "Column": 0,
+      "Row": 5,
+      "IsManualPosition": true,
+      "GridColumns": 22,
+      "GridRows": 10,
+      "ManualColumns": 4,
+      "ManualRows": 5,
+      "IsManualSize": true,
+      "ExtraColumns": -1,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-19T08:35:36.56936+00:00"
+    }
+  }
+}

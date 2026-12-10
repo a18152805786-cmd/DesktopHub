@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1600" viewBox="0 0 2560 1600">
+<rect width="100%" height="100%" fill="#f4f6f8"/>
+<rect x="0" y="0" width="1840" height="1540" fill="#ffffff" opacity="0.55" stroke="#7c8792" stroke-dasharray="14 10" stroke-width="4"/>
+<text x="20" y="36" font-family="Segoe UI" font-size="22" fill="#59616a">Central clear zone</text>
+<rect x="563" y="758" width="369" height="178" rx="12" fill="#6b7280" opacity="0.08" stroke="#6b7280" stroke-width="2"/>
+<text x="575" y="748" font-family="Segoe UI" font-size="18" fill="#30363c">系统 · 临时</text>
+<rect x="-12" y="758" width="484" height="794" rx="12" fill="#1f8a70" opacity="0.08" stroke="#1f8a70" stroke-width="2"/>
+<text x="0" y="748" font-family="Segoe UI" font-size="18" fill="#30363c">科研 · 学习</text>
+<rect x="103" y="142" width="599" height="486" rx="12" fill="#c07a24" opacity="0.08" stroke="#c07a24" stroke-width="2"/>
+<text x="115" y="132" font-family="Segoe UI" font-size="18" fill="#30363c">办公 · 文档</text>
+<rect x="563" y="1066" width="599" height="486" rx="12" fill="#8a929a" opacity="0.08" stroke="#8a929a" stroke-width="2"/>
+<text x="575" y="1056" font-family="Segoe UI" font-size="18" fill="#30363c">待整理</text>
+<rect x="1483" y="142" width="1059" height="332" rx="12" fill="#2563a6" opacity="0.08" stroke="#2563a6" stroke-width="2"/>
+<text x="1495" y="132" font-family="Segoe UI" font-size="18" fill="#30363c">AI · 开发</text>
+<rect x="1483" y="604" width="1059" height="332" rx="12" fill="#7c5cd6" opacity="0.08" stroke="#7c5cd6" stroke-width="2"/>
+<text x="1495" y="594" font-family="Segoe UI" font-size="18" fill="#30363c">日常工具</text>
+<rect x="1828" y="1066" width="714" height="486" rx="12" fill="#b3405c" opacity="0.08" stroke="#b3405c" stroke-width="2"/>
+<text x="1840" y="1056" font-family="Segoe UI" font-size="18" fill="#30363c">游戏</text>
+<rect x="26" y="7" width="105" height="144" rx="4" fill="#9aa1a8" opacity="0.34"><title>此电脑 [UNASSIGNED]</title></rect>
+<rect x="2075" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>DeepSeek Harness [AI_DEV]</title></rect>
+<rect x="26" y="161" width="105" height="144" rx="4" fill="#9aa1a8" opacity="0.34"><title>回收站 [UNASSIGNED]</title></rect>
+<rect x="5" y="775" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>Graduate_Research - 快捷方式 [RESEARCH_STUDY]</title></rect>
+<rect x="5" y="929" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>StataMP 18 (64-bit) [RESEARCH_STUDY]</title></rect>
+<rect x="5" y="1083" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>论文笔记 [RESEARCH_STUDY]</title></rect>
+<rect x="5" y="1237" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>金融理论与政策复习 [RESEARCH_STUDY]</title></rect>
+<rect x="5" y="1391" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>投资学 [RESEARCH_STUDY]</title></rect>
+<rect x="120" y="159" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>文档 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="120" y="313" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>压缩包 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="120" y="467" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>迅游加速器 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="120" y="775" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>HUNNU-Harness-发布包 [RESEARCH_STUDY]</title></rect>
+<rect x="120" y="929" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>Zotero [RESEARCH_STUDY]</title></rect>
+<rect x="120" y="1083" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>论文审稿 [RESEARCH_STUDY]</title></rect>
+<rect x="120" y="1237" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>经济统计学 [RESEARCH_STUDY]</title></rect>
+<rect x="120" y="1391" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>智库研报 [RESEARCH_STUDY]</title></rect>
+<rect x="235" y="159" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>ppt [OFFICE_DOCUMENTS]</title></rect>
+<rect x="235" y="313" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>安装包 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="235" y="467" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>Logitech G HUB [OFFICE_DOCUMENTS]</title></rect>
+<rect x="235" y="775" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>HUNNU-Research-Harness [RESEARCH_STUDY]</title></rect>
+<rect x="235" y="929" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>Obsidian [RESEARCH_STUDY]</title></rect>
+<rect x="235" y="1083" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>Kimi_K3_PPT研究资料交接包_V1 [RESEARCH_STUDY]</title></rect>
+<rect x="235" y="1237" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>科研相关Skills-KimiWork-20260821 [RESEARCH_STUDY]</title></rect>
+<rect x="235" y="1391" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>AI工具学习 [RESEARCH_STUDY]</title></rect>
+<rect x="350" y="159" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>PDF [OFFICE_DOCUMENTS]</title></rect>
+<rect x="350" y="313" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>LibreOffice 26.2 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="350" y="467" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>Logs - 快捷方式 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="350" y="775" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>HUNNU-Research-Harness-Output [RESEARCH_STUDY]</title></rect>
+<rect x="350" y="929" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>论文 [RESEARCH_STUDY]</title></rect>
+<rect x="350" y="1083" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>计量学习 [RESEARCH_STUDY]</title></rect>
+<rect x="350" y="1237" width="105" height="144" rx="4" fill="#1f8a70" opacity="0.88"><title>数据-AI漂洗 [RESEARCH_STUDY]</title></rect>
+<rect x="465" y="159" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>数据表格 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="465" y="313" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>夸克网盘 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="580" y="159" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>图片 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="580" y="313" width="105" height="144" rx="4" fill="#c07a24" opacity="0.88"><title>起诉材料整理 [OFFICE_DOCUMENTS]</title></rect>
+<rect x="580" y="775" width="105" height="144" rx="4" fill="#6b7280" opacity="0.88"><title>Temp [SYSTEM_TEMP]</title></rect>
+<rect x="580" y="1083" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>0731bdd8-dc69-458b-b01b-da03e90d9617 [UNASSIGNED]</title></rect>
+<rect x="580" y="1237" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>FT-Article-Extractor [UNASSIGNED]</title></rect>
+<rect x="580" y="1391" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>坚果云 [UNASSIGNED]</title></rect>
+<rect x="695" y="775" width="105" height="144" rx="4" fill="#6b7280" opacity="0.88"><title>模式A-用Clash代理.bat [SYSTEM_TEMP]</title></rect>
+<rect x="695" y="1083" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>687c8c5c-06d5-4a44-88c5-36fd278e8c96 [UNASSIGNED]</title></rect>
+<rect x="695" y="1237" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>HarnessOutputOwnershipAudit_20260830 [UNASSIGNED]</title></rect>
+<rect x="695" y="1391" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>Cheat Engine [UNASSIGNED]</title></rect>
+<rect x="810" y="775" width="105" height="144" rx="4" fill="#6b7280" opacity="0.88"><title>模式B-用路由器代理（有线，需关Clash）.bat [SYSTEM_TEMP]</title></rect>
+<rect x="810" y="1083" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>日常 [UNASSIGNED]</title></rect>
+<rect x="810" y="1237" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>opus-luna-acceptance-pilot [UNASSIGNED]</title></rect>
+<rect x="1040" y="1083" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>DesktopHub [UNASSIGNED]</title></rect>
+<rect x="925" y="1083" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>C_Drive_Audit_20260902 [UNASSIGNED]</title></rect>
+<rect x="925" y="1237" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>610.88-notebook-win10-win11-64bit-international-dch-whql.exe [UNASSIGNED]</title></rect>
+<rect x="925" y="1391" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>Start-ChatGPT-CodexPP.bat [UNASSIGNED]</title></rect>
+<rect x="810" y="1391" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>DesktopHub [UNASSIGNED]</title></rect>
+<rect x="1040" y="1237" width="105" height="144" rx="4" fill="#8a929a" opacity="0.88"><title>飞智空间站 4.0 [UNASSIGNED]</title></rect>
+<rect x="1500" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>百度网盘 [DAILY_TOOLS]</title></rect>
+<rect x="1500" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>NVIDIA App [DAILY_TOOLS]</title></rect>
+<rect x="1500" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Codex++ [AI_DEV]</title></rect>
+<rect x="2420" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>.ssh - 快捷方式 [AI_DEV]</title></rect>
+<rect x="1615" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>百度网盘同步空间 [DAILY_TOOLS]</title></rect>
+<rect x="1615" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Pixel Repair [DAILY_TOOLS]</title></rect>
+<rect x="1615" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Claude - Pro2 [AI_DEV]</title></rect>
+<rect x="1500" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>东财掘金量化终端 [AI_DEV]</title></rect>
+<rect x="1730" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>微信 [DAILY_TOOLS]</title></rect>
+<rect x="1730" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>QQ [DAILY_TOOLS]</title></rect>
+<rect x="1730" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Claude Profile Switcher [AI_DEV]</title></rect>
+<rect x="1615" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>额度预热 [AI_DEV]</title></rect>
+<rect x="1845" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Creative App [DAILY_TOOLS]</title></rect>
+<rect x="1845" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Revo Uninstaller Pro [DAILY_TOOLS]</title></rect>
+<rect x="1845" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>炉石MOD [GAMES]</title></rect>
+<rect x="1845" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>黑神话：悟空 [GAMES]</title></rect>
+<rect x="1845" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>Firestone [GAMES]</title></rect>
+<rect x="1845" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Claude-Code-Desktop-Switcher-GUI [AI_DEV]</title></rect>
+<rect x="1730" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Antigravity [AI_DEV]</title></rect>
+<rect x="1960" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Free Download Manager [DAILY_TOOLS]</title></rect>
+<rect x="1960" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Z-Library [DAILY_TOOLS]</title></rect>
+<rect x="1960" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>HSmod复盘 [GAMES]</title></rect>
+<rect x="1960" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>九日 [GAMES]</title></rect>
+<rect x="1960" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>Hearthstone Deck Tracker [GAMES]</title></rect>
+<rect x="1960" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Visual Studio Code [AI_DEV]</title></rect>
+<rect x="1845" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Choice金融终端 [AI_DEV]</title></rect>
+<rect x="2075" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Google Chrome [DAILY_TOOLS]</title></rect>
+<rect x="2075" y="775" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>zhong - Chrome [DAILY_TOOLS]</title></rect>
+<rect x="2075" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>Battle.net [GAMES]</title></rect>
+<rect x="2075" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>爐石戰記 [GAMES]</title></rect>
+<rect x="2075" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>Sons Of The Forest [GAMES]</title></rect>
+<rect x="2075" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>WorkBuddy [AI_DEV]</title></rect>
+<rect x="1960" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Clash Verge [AI_DEV]</title></rect>
+<rect x="2190" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Google Drive [DAILY_TOOLS]</title></rect>
+<rect x="2190" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>Steam [GAMES]</title></rect>
+<rect x="2190" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>情感反诈模拟器 [GAMES]</title></rect>
+<rect x="2190" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>The Forest [GAMES]</title></rect>
+<rect x="2190" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>电池模式-关闭wsl [AI_DEV]</title></rect>
+<rect x="2190" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>Gemini [AI_DEV]</title></rect>
+<rect x="2305" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>Microsoft Edge [DAILY_TOOLS]</title></rect>
+<rect x="2305" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>SteamTools [GAMES]</title></rect>
+<rect x="2305" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>太吾绘卷：天幕心帷 [GAMES]</title></rect>
+<rect x="2305" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>THE MERMAID MASK [GAMES]</title></rect>
+<rect x="2305" y="159" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>科研模式-启动wsl [AI_DEV]</title></rect>
+<rect x="2305" y="313" width="105" height="144" rx="4" fill="#2563a6" opacity="0.88"><title>NX30Pro-OpenWrt-20260903 [AI_DEV]</title></rect>
+<rect x="2420" y="621" width="105" height="144" rx="4" fill="#7c5cd6" opacity="0.88"><title>MSI Afterburner [DAILY_TOOLS]</title></rect>
+<rect x="2420" y="1083" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>不心动才有鬼 [GAMES]</title></rect>
+<rect x="2420" y="1237" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>BepInEx - 快捷方式 [GAMES]</title></rect>
+<rect x="2420" y="1391" width="105" height="144" rx="4" fill="#b3405c" opacity="0.88"><title>The Seance of Blake Manor [GAMES]</title></rect>
+</svg>

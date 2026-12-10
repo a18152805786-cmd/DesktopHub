@@ -2,7 +2,20 @@
 
 This directory is the long-term private maintenance clone of `limbo666/DesktopFramesPlus`. The upstream product source has not been renamed or refactored in this phase. The source layout remains the upstream layout under `Code/` so the first baseline stays easy to compare and revert.
 
-## Current state
+## Current state (2026-12-10)
+
+```text
+Status=IN_DAILY_USE since 2026-08-26
+Build=Desktop Frames.exe 2.7.8.358, Release net8.0-windows7.0, built 2026-09-25 from 441b883
+Profile=current-setup/ (live profile copied from the running build on 2026-12-10)
+Download=GitHub release desktophub-2026.12.10 (the running build with that profile in place)
+Origin=https://github.com/a18152805786-cmd/DesktopHub.git (PUBLIC)
+Upstream=https://github.com/limbo666/DesktopFramesPlus.git
+```
+
+See [current-setup/README.md](current-setup/README.md) for what the profile contains and how to restore it.
+
+## Original baseline record (2026-08, kept for history)
 
 ```text
 Task=DesktopHubBaselineAdoption

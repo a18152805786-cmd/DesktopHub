@@ -1,0 +1,47 @@
+{
+  "Version": 2,
+  "Groups": {
+    "SYSTEM_TEMP": {
+      "Column": 0,
+      "Row": 0,
+      "IsManualPosition": false,
+      "GridColumns": 0,
+      "GridRows": 0,
+      "ManualColumns": 3,
+      "ManualRows": 1,
+      "IsManualSize": true,
+      "ExtraColumns": 0,
+      "PinnedMembers": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-10T06:25:09+08:00"
+    },
+    "OFFICE_DOCUMENTS": {
+      "Column": 0,
+      "Row": 0,
+      "IsManualPosition": false,
+      "GridColumns": 0,
+      "GridRows": 0,
+      "ManualColumns": 5,
+      "ManualRows": 2,
+      "IsManualSize": true,
+      "ExtraColumns": 0,
+      "PinnedMembers": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-09-10T06:25:09+08:00"
+    },
+    "AI_DEV": {
+      "Column": 0,
+      "Row": 0,
+      "IsManualPosition": false,
+      "GridColumns": 0,
+      "GridRows": 0,
+      "ManualColumns": 5,
+      "ManualRows": 3,
+      "IsManualSize": true,
+      "ExtraColumns": 0,
+      "PinnedMembers": 0,
+      "Locked": false,
+      "UpdatedUtc": "2026-10-02T09:10:16.1051672+00:00"
+    }
+  }
+}

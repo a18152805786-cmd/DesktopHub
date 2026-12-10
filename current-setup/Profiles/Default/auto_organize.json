@@ -1,0 +1,93 @@
+[
+  {
+    "Id": "32e816ce-9ca7-48ea-8034-d036cf6c9c16",
+    "Name": "DesktopHub V1 文档",
+    "Extensions": ".doc,.docx,.txt,.rtf,.md",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\文档",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 10,
+    "LastRun": "2026-12-07T21:53:40.9973331+08:00"
+  },
+  {
+    "Id": "76c83a29-cf40-4236-94ba-d3cedfadc2ec",
+    "Name": "DesktopHub V1 PPT",
+    "Extensions": ".ppt,.pptx,.pps,.ppsx",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\ppt",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 20,
+    "LastRun": "2026-08-26T10:36:08.1183525+08:00"
+  },
+  {
+    "Id": "57e4f777-0ffd-489f-bfe2-8e21cedd1b8c",
+    "Name": "DesktopHub V1 PDF",
+    "Extensions": ".pdf",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\PDF",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 30,
+    "LastRun": "2026-09-17T12:14:11.5195761+08:00"
+  },
+  {
+    "Id": "d0dceded-a622-4b92-9870-b52a74f79883",
+    "Name": "DesktopHub V1 数据表格",
+    "Extensions": ".xls,.xlsx,.xlsm,.csv,.dta",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\数据表格",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 40,
+    "LastRun": "2026-10-28T08:35:07.8304904+08:00"
+  },
+  {
+    "Id": "92887d02-1e07-4a87-a970-a272836a0e6d",
+    "Name": "DesktopHub V1 图片",
+    "Extensions": ".png,.jpg,.jpeg,.webp,.gif,.bmp",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\图片",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 50,
+    "LastRun": "2026-10-18T20:26:27.7047616+08:00"
+  },
+  {
+    "Id": "102c96be-2ffe-4771-8fd5-1a99bf6a08c7",
+    "Name": "DesktopHub V1 压缩包",
+    "Extensions": ".zip,.rar,.7z",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\压缩包",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 60,
+    "LastRun": "2026-11-04T13:11:01.3646254+08:00"
+  },
+  {
+    "Id": "17169bc2-d153-4b49-9bd6-cc918ae75988",
+    "Name": "DesktopHub V1 安装包",
+    "Extensions": ".msi,.msix",
+    "NameStartsWith": "",
+    "NameContains": "",
+    "TargetFolderPath": "C:\\Users\\71966\\Desktop\\安装包",
+    "ConflictAction": 2,
+    "AutoCreateFrame": false,
+    "IsEnabled": true,
+    "Priority": 70,
+    "LastRun": "2026-08-26T10:36:08.1179617+08:00"
+  }
+]

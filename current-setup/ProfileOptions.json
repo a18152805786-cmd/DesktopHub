@@ -1,0 +1,12 @@
+{
+  "ActiveProfile": "Default",
+  "LastModified": "2026-08-26T12:31:34.0608298+08:00",
+  "DisplayProfileNameOnSwitch": false,
+  "StartupTipsDismissed": true,
+  "Profiles": [
+    {
+      "Name": "Default",
+      "Id": 0
+    }
+  ]
+}
