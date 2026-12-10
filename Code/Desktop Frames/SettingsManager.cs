@@ -96,6 +96,7 @@ namespace Desktop_Frames
         // --- NEW: Desktop Icon Visibility ---
         public static bool HideDesktopElementsOnStart { get; set; } = false;
         public static bool HideDesktopElementsOnAllFramesHide { get; set; } = false;
+        public static bool ShowDesktopGroups { get; set; } = true;
         public static bool ShowDesktopDot { get; set; } = true;
 
         // --- NEW: Idle Fade-Out Settings ---
@@ -269,6 +270,7 @@ namespace Desktop_Frames
                 // Desktop Icon Visibility
                 HideDesktopElementsOnStart,
                 HideDesktopElementsOnAllFramesHide,
+                ShowDesktopGroups,
                 ShowDesktopDot,
                 // Idle Fade-Out
                 FramesFadeOutFx,
@@ -367,6 +369,7 @@ namespace Desktop_Frames
             // Desktop Icon Visibility
             try { HideDesktopElementsOnStart = data.HideDesktopElementsOnStart ?? false; } catch { HideDesktopElementsOnStart = false; }
             try { HideDesktopElementsOnAllFramesHide = data.HideDesktopElementsOnAllFramesHide ?? false; } catch { HideDesktopElementsOnAllFramesHide = false; }
+            try { ShowDesktopGroups = data.ShowDesktopGroups ?? true; } catch { ShowDesktopGroups = true; }
             try { ShowDesktopDot = data.ShowDesktopDot ?? true; } catch { ShowDesktopDot = true; }
 
             // Idle Fade-Out

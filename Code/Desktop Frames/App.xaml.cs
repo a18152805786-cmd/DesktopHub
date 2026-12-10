@@ -51,6 +51,17 @@ namespace Desktop_Frames
                     return;
                 }
 
+                // Renders the quick panel to a PNG and exits; used to review its look
+                // without disturbing the DesktopHub that is already running.
+                string? panelSnapshot = e.Args.FirstOrDefault(arg =>
+                    arg.StartsWith("--quick-panel-snapshot=", StringComparison.OrdinalIgnoreCase));
+                if (panelSnapshot != null)
+                {
+                    QuickPanelWindow.Snapshot(panelSnapshot.Substring("--quick-panel-snapshot=".Length).Trim('"'),
+                        () => Shutdown(0));
+                    return;
+                }
+
                 // Phase 5.3 is a self-contained, manual native-coordinate
                 // command. Run it before mutex/startup side effects so it can
                 // safely operate while the normal DesktopHub instance remains

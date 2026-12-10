@@ -71,6 +71,9 @@ namespace Desktop_Frames.NativeDesktop
             _autoApplyFailedFor = null;
             _plan = plan;
             if (!string.IsNullOrWhiteSpace(planPath)) _planPath = planPath;
+            // The quick panel can switch the group chrome off; the plan is kept
+            // so switching it back on needs no new layout.
+            if (!SettingsManager.ShowDesktopGroups) return;
             IReadOnlyDictionary<NativeDesktopLayoutGroupId, DesktopGroupZone> zones = DesktopGroupZoneStore.Load();
             int spacingX = Math.Max(1, plan.GridSpacingX);
             int spacingY = Math.Max(1, plan.GridSpacingY);

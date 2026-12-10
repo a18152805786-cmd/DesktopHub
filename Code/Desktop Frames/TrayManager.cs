@@ -268,6 +268,11 @@ namespace Desktop_Frames
                         LogManager.Log(LogManager.LogLevel.Debug, LogManager.LogCategory.UI,
                             $"TrayIcon: Single click with modifiers - Ctrl:{isCtrlPressed}, Alt:{isAltPressed}, Shift:{isShiftPressed}");
                     }
+                    else
+                    {
+                        // A plain left click opens the quick panel: the everyday switches.
+                        System.Windows.Application.Current?.Dispatcher.BeginInvoke(new Action(QuickPanelWindow.Toggle));
+                    }
                 }
             }
             catch (Exception ex)
@@ -341,9 +346,12 @@ namespace Desktop_Frames
             }
 
             var trayMenu = new ContextMenuStrip();
-            trayMenu.Items.Add(Strings.MenuAbout, null, (s, e) => AboutFormManager.ShowAboutForm());
-            trayMenu.Items.Add(Strings.MenuOptions, null, (s, e) => OptionsFormManager.ShowOptionsForm());
-            trayMenu.Items.Add(new ToolStripSeparator());
+
+            // Everyday entries first; everything for power users sits under "更多".
+            var quickPanelItem = new ToolStripMenuItem("打开快捷面板") { Font = new Font(trayMenu.Font, System.Drawing.FontStyle.Bold) };
+            quickPanelItem.Click += (s, e) => System.Windows.Application.Current?.Dispatcher.BeginInvoke(new Action(QuickPanelWindow.Toggle));
+            trayMenu.Items.Add(quickPanelItem);
+            trayMenu.Items.Add(Strings.TrayRefreshDesktopLayout, null, (s, e) => RefreshDesktopLayout());
 
             // Desktop group zones. Edit mode is where the boundaries become
             // visible and resizable; refresh picks up new desktop items while
@@ -355,34 +363,26 @@ namespace Desktop_Frames
                 UpdateDesktopLayoutMenu();
             };
             trayMenu.Items.Add(_editLayoutMenuItem);
-            trayMenu.Items.Add(Strings.TrayRefreshDesktopLayout, null, (s, e) => RefreshDesktopLayout());
+            // The quick panel can switch edit mode too, so read it when the menu opens.
+            trayMenu.Opening += (s, e) => UpdateDesktopLayoutMenu();
+            trayMenu.Items.Add(new ToolStripSeparator());
+
+            var more = new ToolStripMenuItem("更多");
+            trayMenu.Items.Add(more);
+            ToolStripItemCollection moreItems = more.DropDownItems;
+
+            moreItems.Add(Strings.MenuOptions, null, (s, e) => OptionsFormManager.ShowOptionsForm());
 
             // One layout per display. The list is read when the submenu opens,
             // so it always names the display that is connected right now.
             _displaySchemesMenuItem = new ToolStripMenuItem(Strings.TrayDesktopLayoutSchemes);
             _displaySchemesMenuItem.DropDownItems.Add(new ToolStripMenuItem(Strings.TrayDisplaySchemeNone) { Enabled = false });
             _displaySchemesMenuItem.DropDownOpening += (s, e) => UpdateDisplaySchemesMenu();
-            trayMenu.Items.Add(_displaySchemesMenuItem);
-            trayMenu.Items.Add(new ToolStripSeparator());
-
-            // Profiles Submenu
-            _profilesMenuItem = new ToolStripMenuItem(Strings.TrayProfiles);
-            trayMenu.Items.Add(_profilesMenuItem);
-
-            // Standalone Automation Toggle with explicit Save
-            _automationMenuItem = new ToolStripMenuItem(Strings.LblEnableProfileAutomation) { CheckOnClick = true };
-            _automationMenuItem.Checked = SettingsManager.EnableProfileAutomation;
-            _automationMenuItem.Click += (s, e) => {
-                SettingsManager.EnableProfileAutomation = _automationMenuItem.Checked;
-                try { SettingsManager.SaveSettings(); } catch { }
-                if (SettingsManager.EnableProfileAutomation) AutomationManager.Start();
-            };
-            trayMenu.Items.Add(_automationMenuItem);
-
-            trayMenu.Items.Add(new ToolStripSeparator());
+            moreItems.Add(_displaySchemesMenuItem);
+            moreItems.Add(new ToolStripSeparator());
 
             // --- SMART DESKTOP OPTIONS ---
-            trayMenu.Items.Add(Strings.BtnSmartDesktopRules, null, (s, e) =>
+            moreItems.Add(Strings.BtnSmartDesktopRules, null, (s, e) =>
             {
                 System.Windows.Application.Current?.Dispatcher.BeginInvoke(new Action(() =>
                 {
@@ -402,20 +402,34 @@ namespace Desktop_Frames
                 else
                     AutoOrganizeManager.Stop();
             };
-            trayMenu.Items.Add(_autoOrganizeMenuItem);
-
-            trayMenu.Items.Add(new ToolStripSeparator());
+            // The quick panel can change it as well.
+            more.DropDownOpening += (s, e) => _autoOrganizeMenuItem.Checked = SettingsManager.EnableAutoOrganize;
+            moreItems.Add(_autoOrganizeMenuItem);
+            moreItems.Add(new ToolStripSeparator());
             // --- END SMART DESKTOP OPTIONS ---
 
-            trayMenu.Items.Add(Strings.TrayReloadAllFrames, null, async (s, e) => { await reloadallFrames(); });
+            // Profiles Submenu
+            _profilesMenuItem = new ToolStripMenuItem(Strings.TrayProfiles);
+            moreItems.Add(_profilesMenuItem);
 
-            trayMenu.Items.Add(new ToolStripSeparator());
+            // Standalone Automation Toggle with explicit Save
+            _automationMenuItem = new ToolStripMenuItem(Strings.LblEnableProfileAutomation) { CheckOnClick = true };
+            _automationMenuItem.Checked = SettingsManager.EnableProfileAutomation;
+            _automationMenuItem.Click += (s, e) => {
+                SettingsManager.EnableProfileAutomation = _automationMenuItem.Checked;
+                try { SettingsManager.SaveSettings(); } catch { }
+                if (SettingsManager.EnableProfileAutomation) AutomationManager.Start();
+            };
+            moreItems.Add(_automationMenuItem);
+            moreItems.Add(new ToolStripSeparator());
+
+            moreItems.Add(Strings.TrayReloadAllFrames, null, async (s, e) => { await reloadallFrames(); });
 
             _showHiddenFramesItem = new ToolStripMenuItem(Strings.TrayShowHiddenFrames) { Enabled = false };
-            trayMenu.Items.Add(_showHiddenFramesItem);
+            moreItems.Add(_showHiddenFramesItem);
 
             string focusHotkeyStr = GetFocusFrameHotkeyString();
-            trayMenu.Items.Add(Strings.Get("TrayFocusFrame", focusHotkeyStr), null, (s, e) =>
+            moreItems.Add(Strings.Get("TrayFocusFrame", focusHotkeyStr), null, (s, e) =>
             {
                 System.Windows.Application.Current?.Dispatcher.BeginInvoke(new Action(() =>
                 {
@@ -423,6 +437,8 @@ namespace Desktop_Frames
                     focusManager.ShowDialog();
                 }));
             });
+            moreItems.Add(new ToolStripSeparator());
+            moreItems.Add(Strings.MenuAbout, null, (s, e) => AboutFormManager.ShowAboutForm());
 
             trayMenu.Items.Add(new ToolStripSeparator());
             trayMenu.Items.Add(Strings.MenuExit, null, (s, e) => System.Windows.Application.Current.Shutdown());
