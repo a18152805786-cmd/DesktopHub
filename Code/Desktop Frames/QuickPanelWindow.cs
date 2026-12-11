@@ -117,6 +117,7 @@ namespace Desktop_Frames
                 !SettingsManager.HideDesktopElementsOnStart, SetIconsVisible);
             AddRow(stack, "", "开机启动", "开机后自动运行 DesktopHub",
                 TrayManager.IsStartWithWindows, SetStartWithWindows);
+            stack.Children.Add(BuildEffectPicker());
 
             stack.Children.Add(Rule(new Thickness(0, 6, 0, 16)));
             stack.Children.Add(BuildButtons());
@@ -268,6 +269,109 @@ namespace Desktop_Frames
             parent.Children.Add(row);
             return toggle;
         }
+
+        /// <summary>
+        /// "点击特效": four small chips. Picking one saves it and plays it once on
+        /// the chip itself, so the choice is seen rather than described.
+        /// </summary>
+        private UIElement BuildEffectPicker()
+        {
+            var panel = new StackPanel { Margin = new Thickness(0, 4, 0, 0) };
+            var head = new Grid();
+            head.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+            head.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+            head.Children.Add(new Border
+            {
+                Width = 34, Height = 34,
+                CornerRadius = new CornerRadius(10),
+                Background = new SolidColorBrush(AccentSoft),
+                Margin = new Thickness(0, 0, 12, 0),
+                VerticalAlignment = VerticalAlignment.Center,
+                Child = new TextBlock
+                {
+                    Text = "\uE734", FontFamily = IconFont, FontSize = 15,
+                    Foreground = new SolidColorBrush(Accent),
+                    HorizontalAlignment = HorizontalAlignment.Center,
+                    VerticalAlignment = VerticalAlignment.Center
+                }
+            });
+            var text = new StackPanel { VerticalAlignment = VerticalAlignment.Center };
+            text.Children.Add(new TextBlock
+            {
+                Text = "点击特效", FontSize = 14, FontWeight = FontWeights.SemiBold,
+                Foreground = new SolidColorBrush(Ink)
+            });
+            text.Children.Add(new TextBlock
+            {
+                Text = "点分组里的图标时，飘出一点小动画", FontSize = 12, Margin = new Thickness(0, 2, 8, 0),
+                Foreground = new SolidColorBrush(Muted), TextTrimming = TextTrimming.CharacterEllipsis
+            });
+            Grid.SetColumn(text, 1);
+            head.Children.Add(text);
+            panel.Children.Add(head);
+
+            var chips = new System.Windows.Controls.Primitives.UniformGrid { Columns = ClickEffects.Styles.Length, Margin = new Thickness(46, 10, 0, 6) };
+            var all = new System.Collections.Generic.List<(string Id, Border Chip, TextBlock Label)>();
+            foreach ((string id, string name) in ClickEffects.Styles)
+            {
+                var label = new TextBlock
+                {
+                    Text = name, FontSize = 12.5, FontWeight = FontWeights.SemiBold,
+                    VerticalAlignment = VerticalAlignment.Center
+                };
+                var content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center };
+                content.Children.Add(new System.Windows.Shapes.Ellipse
+                {
+                    Width = 8, Height = 8, Margin = new Thickness(0, 1, 6, 0),
+                    VerticalAlignment = VerticalAlignment.Center,
+                    Fill = new SolidColorBrush(EffectColor(id))
+                });
+                content.Children.Add(label);
+                var chip = new Border
+                {
+                    Height = 30,
+                    Margin = new Thickness(0, 0, 6, 0),
+                    CornerRadius = new CornerRadius(10),
+                    BorderThickness = new Thickness(1),
+                    Cursor = Cursors.Hand,
+                    Child = content
+                };
+                all.Add((id, chip, label));
+                chip.MouseLeftButtonUp += (s, e) =>
+                {
+                    SettingsManager.ClickEffect = id;
+                    SettingsManager.SaveSettings();
+                    PaintChips(all);
+                    Point middle = chip.TranslatePoint(new Point(chip.ActualWidth / 2, chip.ActualHeight / 2), this);
+                    ClickEffects.PlayAtDip(id, Left + middle.X, Top + middle.Y);
+                    e.Handled = true;
+                };
+                chips.Children.Add(chip);
+            }
+            PaintChips(all);
+            panel.Children.Add(chips);
+            return panel;
+        }
+
+        private static void PaintChips(System.Collections.Generic.List<(string Id, Border Chip, TextBlock Label)> chips)
+        {
+            string current = ClickEffects.Current;
+            foreach ((string id, Border chip, TextBlock label) in chips)
+            {
+                bool on = id == current;
+                chip.Background = new SolidColorBrush(on ? Accent : Colors.White);
+                chip.BorderBrush = new SolidColorBrush(on ? Accent : Line);
+                label.Foreground = new SolidColorBrush(on ? Colors.White : Ink);
+            }
+        }
+
+        private static Color EffectColor(string id) => id switch
+        {
+            "sakura" => Color.FromRgb(0xF4, 0x9A, 0xBA),
+            "tide" => Color.FromRgb(0x5C, 0xC0, 0xE4),
+            "firefly" => Color.FromRgb(0xE2, 0xD2, 0x4A),
+            _ => Off
+        };
 
         private UIElement BuildButtons()
         {

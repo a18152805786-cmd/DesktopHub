@@ -62,6 +62,31 @@ namespace Desktop_Frames
                     return;
                 }
 
+                // Review aid: plays one effect for real in the middle of the primary screen, then exits.
+                string? effectDemo = e.Args.FirstOrDefault(arg =>
+                    arg.StartsWith("--click-effect-demo=", StringComparison.OrdinalIgnoreCase));
+                if (effectDemo != null)
+                {
+                    string style = effectDemo.Substring("--click-effect-demo=".Length).Trim('"');
+                    Desktop_Frames.NativeDesktop.ClickEffects.PlayAtDip(style,
+                        SystemParameters.PrimaryScreenWidth / 2, SystemParameters.PrimaryScreenHeight / 2);
+                    var demoTimer = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(2.5) };
+                    demoTimer.Tick += (_, _) => { demoTimer.Stop(); Shutdown(0); };
+                    demoTimer.Start();
+                    return;
+                }
+
+                // Review aid: draws a few frames of every click effect into a folder, then exits.
+                string? effectSnapshot = e.Args.FirstOrDefault(arg =>
+                    arg.StartsWith("--click-effect-snapshot=", StringComparison.OrdinalIgnoreCase));
+                if (effectSnapshot != null)
+                {
+                    Desktop_Frames.NativeDesktop.ClickEffectWindow.SaveFrames(
+                        effectSnapshot.Substring("--click-effect-snapshot=".Length).Trim('"'));
+                    Shutdown(0);
+                    return;
+                }
+
                 // Phase 5.3 is a self-contained, manual native-coordinate
                 // command. Run it before mutex/startup side effects so it can
                 // safely operate while the normal DesktopHub instance remains

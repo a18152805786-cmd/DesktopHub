@@ -97,6 +97,8 @@ namespace Desktop_Frames
         public static bool HideDesktopElementsOnStart { get; set; } = false;
         public static bool HideDesktopElementsOnAllFramesHide { get; set; } = false;
         public static bool ShowDesktopGroups { get; set; } = true;
+        // Animation played when an icon in a desktop group is clicked: off, sakura, tide or firefly.
+        public static string ClickEffect { get; set; } = "sakura";
         public static bool ShowDesktopDot { get; set; } = true;
 
         // --- NEW: Idle Fade-Out Settings ---
@@ -271,6 +273,7 @@ namespace Desktop_Frames
                 HideDesktopElementsOnStart,
                 HideDesktopElementsOnAllFramesHide,
                 ShowDesktopGroups,
+                ClickEffect,
                 ShowDesktopDot,
                 // Idle Fade-Out
                 FramesFadeOutFx,
@@ -370,6 +373,7 @@ namespace Desktop_Frames
             try { HideDesktopElementsOnStart = data.HideDesktopElementsOnStart ?? false; } catch { HideDesktopElementsOnStart = false; }
             try { HideDesktopElementsOnAllFramesHide = data.HideDesktopElementsOnAllFramesHide ?? false; } catch { HideDesktopElementsOnAllFramesHide = false; }
             try { ShowDesktopGroups = data.ShowDesktopGroups ?? true; } catch { ShowDesktopGroups = true; }
+            try { ClickEffect = data.ClickEffect ?? "sakura"; } catch { ClickEffect = "sakura"; }
             try { ShowDesktopDot = data.ShowDesktopDot ?? true; } catch { ShowDesktopDot = true; }
 
             // Idle Fade-Out

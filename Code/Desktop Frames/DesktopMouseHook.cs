@@ -108,6 +108,9 @@ namespace DesktopFrames
                 }
 
                 HandleClick(data.pt, data.time);
+
+                // Petals / ripple / fireflies on a click in a desktop group; it only queues work.
+                Desktop_Frames.NativeDesktop.ClickEffects.OnMouseDown(data.pt.x, data.pt.y);
             }
             return CallNextHookEx(_hookHandle, nCode, wParam, lParam);
         }

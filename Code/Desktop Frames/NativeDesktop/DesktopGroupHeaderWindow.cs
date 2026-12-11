@@ -13,7 +13,8 @@ namespace Desktop_Frames.NativeDesktop
     /// A minimal Fluent group label that floats over the Desktop wallpaper.
     /// It is a left-aligned text chip followed by a hairline rule - deliberately
     /// not a filled bar - and it is the drag handle for the whole icon group.
-    /// The window never animates and never repaints on a timer.
+    /// The window itself never animates; a click effect plays in a separate,
+    /// short-lived window (see ClickEffects).
     /// </summary>
     internal sealed class DesktopGroupHeaderWindow : Window
     {
@@ -266,6 +267,7 @@ namespace Desktop_Frames.NativeDesktop
             if (!_dragging)
             {
                 Cursor = Cursors.SizeAll;
+                PlayClickEffect();
                 return;
             }
             _dragging = false;
@@ -276,9 +278,17 @@ namespace Desktop_Frames.NativeDesktop
             if (_previewDeltaColumns == 0 && _previewDeltaRows == 0)
             {
                 SnapHome();
+                PlayClickEffect();
                 return;
             }
             GroupDropped?.Invoke(_groupId, _previewDeltaColumns, _previewDeltaRows);
+        }
+
+        /// <summary>A plain click on the label (no drag) gets the same effect as an icon in the group.</summary>
+        private void PlayClickEffect()
+        {
+            Point at = GetCursorDevicePoint();
+            ClickEffects.PlayAtDevice(at.X, at.Y, _desktopDpi);
         }
 
         /// <summary>Returns the header to the position the plan says it belongs at.</summary>
